@@ -9,7 +9,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/Appx-ae/answered-releases?label=release&color=0c5f54)](https://github.com/Appx-ae/answered-releases/releases/latest)
 [![License](https://img.shields.io/badge/license-Proprietary%20%C2%B7%20All%20Rights%20Reserved-334155)](./LICENSE)
 [![Works on](https://img.shields.io/badge/works%20on-phone%20%C2%B7%20Mac%20%C2%B7%20PC-111827)](https://answered.ae)
-[![Languages](https://img.shields.io/badge/languages-English%20%C2%B7%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-b45309)](https://answered.ae)
+[![Languages](https://img.shields.io/badge/languages-English%20%C2%B7%20Arabic-b45309)](https://answered.ae)
 [![Appx](https://img.shields.io/badge/by-appx.ae-0284c7)](https://www.appx.ae)
 
 [**Open Answered**](https://answered.ae) · [**What's New**](https://github.com/Appx-ae/answered-releases/releases) · [**Features**](#highlights) · [**Plans**](#plans) · [**Guides**](https://answered.ae/help) · [**Security**](./SECURITY.md)
